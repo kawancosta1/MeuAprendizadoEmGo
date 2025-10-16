@@ -1,0 +1,8 @@
+
+    {
+      "id_pedido": 101,
+      "item_detalhe": {
+        "nome_produto": "Teclado",
+        "preco": 150.00
+      }
+    }
