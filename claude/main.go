@@ -6,10 +6,10 @@ import (
 
 func main() {
 	nome := "";
-	fmt.Println("Agora está rodando de verdade!")
+	
 	
 	fmt.Scanln(&nome)
-	fmt.Printf("Ola %s \n",nome)
+	fmt.Printf("Olá %s, é um prazer em conhecê-lo! \n",nome)
 
 
 }
